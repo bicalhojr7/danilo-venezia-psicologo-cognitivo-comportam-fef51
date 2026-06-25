@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Danilo Venezia | Psicologia Clínica e Terapia do Esquema</title>
+<!-- Google Fonts: Hanken Grotesk for the "Grotesque" industrial look -->
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#404754",
+                    "secondary-fixed": "#dce2f3",
+                    "secondary-fixed-dim": "#c0c7d6",
+                    "on-background": "#111111", // Overridden as per user request
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface-variant": "#444748",
+                    "secondary": "#585f6c",
+                    "on-tertiary": "#ffffff",
+                    "background": "#fdf8f8",
+                    "outline": "#747878",
+                    "on-secondary-fixed": "#151c27",
+                    "surface-dim": "#ddd9d8",
+                    "error-container": "#ffdad6",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#5f5e5e",
+                    "surface-container": "#f1edec",
+                    "surface-container-high": "#ebe7e7",
+                    "on-secondary-container": "#5e6572",
+                    "outline-variant": "#c4c7c7",
+                    "secondary-container": "#dce2f3",
+                    "error": "#ba1a1a",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#6992f0",
+                    "inverse-surface": "#313030",
+                    "tertiary-fixed": "#d9e2ff",
+                    "tertiary-container": "#002a69",
+                    "on-error-container": "#93000a",
+                    "primary": "#181919",
+                    "surface-container-low": "#f7f3f2",
+                    "inverse-primary": "#c8c6c6",
+                    "surface": "#fdf8f8",
+                    "on-primary-fixed-variant": "#474747",
+                    "on-tertiary-fixed-variant": "#00429c",
+                    "on-surface": "#1c1b1b",
+                    "on-primary-fixed": "#1b1c1c",
+                    "inverse-on-surface": "#f4f0ef",
+                    "on-error": "#ffffff",
+                    "tertiary": "#00163f",
+                    "primary-fixed-dim": "#c8c6c6",
+                    "on-primary-container": "#959494",
+                    "surface-container-highest": "#e5e2e1",
+                    "surface-bright": "#fdf8f8",
+                    "surface-variant": "#e5e2e1",
+                    "primary-container": "#2d2d2d", // Graphite
+                    "on-tertiary-fixed": "#001945",
+                    "tertiary-fixed-dim": "#b0c6ff",
+                    "primary-fixed": "#e4e2e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "base": "8px",
+                    "xl": "80px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "xs": "4px",
+                    "md": "24px",
+                    "sm": "12px",
+                    "lg": "48px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Hanken Grotesk"],
+                    "label-md": ["Hanken Grotesk"],
+                    "label-sm": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-lg-mobile": ["Hanken Grotesk"],
+                    "headline-lg": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "headline-xl": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "label-md": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "label-sm": ["10px", {"lineHeight": "1", "letterSpacing": "0.03em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #fdf8f8; color: #111111; overflow-x: hidden; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .bento-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; }
+        @media (max-width: 768px) { .bento-grid { display: flex; flex-direction: column; gap: 16px; } }
+        .custom-active { scale: 0.95; transition: transform 0.1s; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-surface border-b-2 border-primary flex justify-between items-center px-margin-mobile md:px-margin-desktop py-base">
+<div class="font-headline-lg text-headline-lg font-bold text-primary uppercase tracking-tight">
+            DANILO VENEZIA
+        </div>
+<div class="hidden md:flex gap-md items-center">
+<span class="text-on-tertiary-fixed-variant font-bold font-label-md">HOME</span>
+<span class="text-on-surface-variant font-label-md hover:text-on-tertiary-fixed-variant cursor-pointer transition-colors">SOBRE</span>
+<span class="text-on-surface-variant font-label-md hover:text-on-tertiary-fixed-variant cursor-pointer transition-colors">SERVIÇOS</span>
+</div>
+<a class="bg-primary-container text-on-primary px-md py-sm font-label-md uppercase hover:bg-on-background transition-colors active:scale-95" href="https://wa.me/5531993802987">
+            CONTATO
+        </a>
+</header>
+<main class="flex-grow">
+<!-- Hero Section: Premium Clinical Vibe -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-lg">
+<div class="bento-grid">
+<div class="col-span-12 md:col-span-7 flex flex-col justify-center bg-primary-container p-lg text-on-primary">
+<h1 class="font-display-lg text-display-lg md:text-display-lg mb-md leading-tight">
+                        SAÚDE MENTAL BASEADA EM EVIDÊNCIA.
+                    </h1>
+<p class="font-body-lg text-body-lg max-w-xl opacity-90 border-l-2 border-on-tertiary-container pl-md">
+                        Psicologia clínica ética e Terapia do Esquema para quem busca clareza, resolução de padrões e autoconhecimento profundo.
+                    </p>
+<div class="mt-lg">
+<a class="inline-block bg-white text-on-background px-lg py-md font-label-md font-bold uppercase tracking-widest border-2 border-white hover:bg-transparent hover:text-white transition-all" href="https://wa.me/5531993802987">
+                            Agendar Sessão Inicial
+                        </a>
+</div>
+</div>
+<div class="col-span-12 md:col-span-5 h-[400px] md:h-auto overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A sophisticated, editorial portrait of a professional male psychologist in a modern clinical office. He is sitting in a designer armchair, looking towards the camera with a calm and confident expression. The room features minimalist architecture with graphite accents, clean lines, and soft natural lighting coming from a large window. The atmosphere is quiet, intellectual, and high-end, matching a professional medical and therapeutic context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDazDQgwGsUH4q53H8lyWEOXK_GwH8P7brJeFYwr2i2Kr5_BcofZY4be5N4hdtt0cSed1sqEUt_li4ObgnunnUhrTBNSNOp7Zl1UfsaiclNw0rW1vKyXjWPnmgSfhPBHsHsNRQLeZXUe8nY0GMUTTlKEC9SiXK1-bCIn7RzD6Y8CyMVMi6PEU3KB-VasGrtmlfkkce0HaYKgxaWh5hZHS3LNAhTnBQ_VVC4fGxpWoDD_PsyV5bO8h8l-1Lu3OygS1RgEnZfWDRVDOs"/>
+</div>
+</div>
+</section>
+<!-- Modular Section: Therapeutic Approaches -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-md">
+<div class="bento-grid">
+<div class="col-span-12 md:col-span-4 bg-surface-container-high p-lg border-2 border-primary-container">
+<span class="material-symbols-outlined text-primary text-4xl mb-md">psychology</span>
+<h2 class="font-headline-lg text-headline-lg mb-sm uppercase">TCC</h2>
+<p class="font-body-md text-body-md">
+                        Foco no aqui e agora. A Terapia Cognitivo-Comportamental identifica e reestrutura padrões de pensamento disfuncionais para mudança direta de comportamento.
+                    </p>
+</div>
+<div class="col-span-12 md:col-span-8 bg-primary-container p-lg text-on-primary">
+<div class="flex flex-col md:flex-row gap-lg h-full">
+<div class="flex-1">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-4xl mb-md">account_tree</span>
+<h2 class="font-headline-lg text-headline-lg mb-sm uppercase">Terapia do Esquema</h2>
+<p class="font-body-md text-body-md opacity-80">
+                                Uma abordagem integrativa que vai além dos sintomas. Investigamos as raízes emocionais e "esquemas" formados na infância que sustentam comportamentos repetitivos e autossabotagem na vida adulta.
+                            </p>
+</div>
+<div class="w-full md:w-1/3 border-t-2 md:border-t-0 md:border-l-2 border-on-primary-container pt-md md:pt-0 md:pl-md flex items-center">
+<p class="font-label-md italic uppercase text-on-tertiary-fixed-variant">
+                                "Não é apenas sobre o que você pensa, mas como você sente e processa suas necessidades emocionais básicas."
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- "Para quem é" Section -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-lg">
+<div class="bg-surface border-2 border-primary p-lg">
+<h2 class="font-headline-xl text-headline-xl mb-lg uppercase border-b-2 border-primary-container pb-md">Para quem é a terapia?</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<div class="flex flex-col gap-sm">
+<span class="font-label-md text-primary opacity-50">01</span>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase">Ansiedade e Stress</h3>
+<p class="font-body-md text-body-md">Gestão de crises, Burnout e transtornos de ansiedade generalizada com foco em ferramentas práticas.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-label-md text-primary opacity-50">02</span>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase">Padrões Repetitivos</h3>
+<p class="font-body-md text-body-md">Identificação de ciclos de autossabotagem em relacionamentos, carreira e vida pessoal através do Esquema.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-label-md text-primary opacity-50">03</span>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase">Alta Performance</h3>
+<p class="font-body-md text-body-md">Desenvolvimento de inteligência emocional para profissionais que buscam equilíbrio sob pressão.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section: Rigid Modular -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-lg bg-on-background text-white">
+<h2 class="font-headline-xl text-headline-xl mb-lg uppercase text-center">Processo Terapêutico</h2>
+<div class="max-w-4xl mx-auto space-y-gutter">
+<div class="border-b border-primary-fixed-dim pb-md group cursor-pointer">
+<div class="flex justify-between items-center">
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase">Quanto tempo dura o tratamento?</h3>
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+<p class="mt-md font-body-md text-secondary-fixed-dim">A duração é variável. A TCC costuma ser mais breve e focada em metas específicas, enquanto a Terapia do Esquema pode demandar um tempo maior para o trabalho de reestruturação de padrões profundos.</p>
+</div>
+<div class="border-b border-primary-fixed-dim pb-md group cursor-pointer">
+<div class="flex justify-between items-center">
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase">As sessões são online ou presenciais?</h3>
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+<p class="mt-md font-body-md text-secondary-fixed-dim">Atualmente, priorizamos o atendimento online pela flexibilidade e alcance, utilizando plataformas seguras e criptografadas para garantir o sigilo absoluto.</p>
+</div>
+<div class="border-b border-primary-fixed-dim pb-md group cursor-pointer">
+<div class="flex justify-between items-center">
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase">Como funciona o primeiro contato?</h3>
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+<p class="mt-md font-body-md text-secondary-fixed-dim">Realizamos uma breve triagem inicial via WhatsApp para entender sua demanda e alinhar expectativas antes de agendar a primeira sessão de avaliação técnica.</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-xl">
+<div class="bg-primary-container p-xl text-center flex flex-col items-center">
+<h2 class="font-display-lg text-display-lg text-white uppercase mb-lg">Pronto para começar?</h2>
+<a class="bg-white text-on-background px-xl py-lg font-headline-lg uppercase hover:bg-secondary-fixed transition-transform active:scale-95 flex items-center gap-md" href="https://wa.me/5531993802987">
+<span class="material-symbols-outlined">chat</span>
+                    Falar via WhatsApp
+                </a>
+<p class="mt-md text-on-primary-container font-label-md">(31) 99380-2987 • Resposta em até 24h</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto bg-primary text-on-primary border-t-2 border-primary-container px-margin-mobile md:px-margin-desktop py-lg">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-gutter">
+<div class="flex flex-col">
+<span class="font-headline-lg text-headline-lg font-bold uppercase">DANILO VENEZIA</span>
+<p class="font-body-md text-body-md opacity-60">Psicólogo Clínico | CRP 04/XXXXX</p>
+</div>
+<div class="flex flex-col md:flex-row gap-lg font-label-md uppercase">
+<a class="hover:text-tertiary-fixed-dim transition-colors" href="#">Privacidade</a>
+<a class="hover:text-tertiary-fixed-dim transition-colors" href="#">Termos</a>
+<a class="hover:text-tertiary-fixed-dim transition-colors" href="https://wa.me/5531993802987">Agendamento</a>
+</div>
+</div>
+<div class="mt-xl border-t border-primary-container pt-md flex justify-between text-xs opacity-40">
+<p>© 2024 Danilo Venezia. Psicologia Clínica e Terapia do Esquema.</p>
+<p>Belo Horizonte - MG / Atendimento Global Online</p>
+</div>
+<!-- Schema.org LocalBusiness -->
+<script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "Danilo Venezia Psicologia Clínica",
+          "image": "placeholder",
+          "@id": "",
+          "url": "https://danilovenezia.com.br",
+          "telephone": "+5531993802987",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Atendimento Online",
+            "addressLocality": "Belo Horizonte",
+            "addressRegion": "MG",
+            "postalCode": "30000-000",
+            "addressCountry": "BR"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -19.9167,
+            "longitude": -43.9345
+          },
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "20:00"
+          }
+        }
+        </script>
+</footer>
+<!-- Floating Action Button (FAB) Mobile -->
+<a class="md:hidden fixed bottom-6 right-6 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl z-50 animate-bounce" href="https://wa.me/5531993802987">
+<svg fill="currentColor" height="32" viewbox="0 0 16 16" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93a7.898 7.898 0 0 0-2.327-5.594l.008-.008zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"></path>
+</svg>
+</a>
+<script>
+        // Micro-interaction for FAQ accordion
+        document.querySelectorAll('.group.cursor-pointer').forEach(item => {
+            item.addEventListener('click', () => {
+                const p = item.querySelector('p');
+                const icon = item.querySelector('.material-symbols-outlined');
+                const isHidden = p.classList.contains('hidden');
+                
+                // Close all others
+                document.querySelectorAll('.group.cursor-pointer p').forEach(el => el.classList.add('hidden'));
+                document.querySelectorAll('.group.cursor-pointer .material-symbols-outlined').forEach(el => el.style.transform = 'rotate(0deg)');
+
+                if(isHidden) {
+                    p.classList.remove('hidden');
+                    icon.style.transform = 'rotate(180deg)';
+                } else {
+                    p.classList.add('hidden');
+                    icon.style.transform = 'rotate(0deg)';
+                }
+            });
+            // Initial state
+            item.querySelector('p').classList.add('hidden');
+        });
+    </script>
+</body></html>
